@@ -10,11 +10,12 @@ namespace TodoServerApp.Data
         protected override void OnModelCreating(ModelBuilder builder)
         {
             base.OnModelCreating(builder);
+            DateTime currentTime = new(2026, 12, 1, 12, 22, 0);
             builder.Entity<TaskItem>().HasData([
-                    new() { Id = 1, Title = "Задача 1", Description = "Описание задачи 1", CreatedDate= new DateTime(2026, 1, 1, 0, 0, 0, DateTimeKind.Utc)},
-                    new() { Id = 2, Title = "Задача 2", Description = "Описание задачи 2", CreatedDate= new DateTime(2026, 1, 1, 0, 0, 0, DateTimeKind.Utc)},
-                    new() { Id = 3, Title = "Задача 3", Description = "Описание задачи 3", CreatedDate= new DateTime(2026, 1, 1, 0, 0, 0, DateTimeKind.Utc)},
-                    new() { Id = 4, Title = "Задача 4", Description = "Описание задачи 4", CreatedDate= new DateTime(2026, 1, 1, 0, 0, 0, DateTimeKind.Utc)}
+                    new() { Id = 1, Title = "Задача 1", Description = "Описание задачи 1", CreatedDate = currentTime},
+                    new() { Id = 2, Title = "Задача 2", Description = "Описание задачи 2", CreatedDate = currentTime},
+                    new() { Id = 3, Title = "Задача 3", Description = "Описание задачи 3", CreatedDate = currentTime},
+                    new() { Id = 4, Title = "Задача 4", Description = "Описание задачи 4", CreatedDate = currentTime}
                 ]);
         }
     }
